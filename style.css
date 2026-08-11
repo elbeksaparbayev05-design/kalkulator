@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif ;
+}
+
+.otaxon{
+    display: flex;
+    flex-direction: column;
+    /* width: 230px; */
+    /* height: 350px; */
+    background-color: white;
+    align-items: center;
+    border-radius: 30px;
+    justify-content: start;
+    gap: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+.biginput{
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  height: auto;
+
+}
+.inputcontainer{
+    width: 190px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    border-radius: 25px;
+    background-color: rgb(90, 138, 249);
+    border: none; 
+    /* padding: 30px; */
+    color: white;
+}
+.input{
+    width: 150px;
+    height: 30px;
+    padding: 10px;
+    margin: 10px;
+    outline: none;
+    /* border-radius: 25px; */
+    background-color: rgb(90, 138, 249);
+    border: none; 
+
+    /* padding: 30px; */
+    color: white;
+    /* margin-top: 20px; */
+}
+.input::placeholder{
+    color: rgb(208, 208, 208);
+    font-size: 15px;
+    /* padding: 30px; */
+}
+.button_container{
+    display: flex;
+    flex-direction: row;
+    gap:8px;
+}
+/* tugnmalar */
+.birinchiqator{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.ikkinchiqator{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.uchinchiqator{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+.tortinchiqator{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+/* raqamlar */
+.raqam{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(214, 226, 237);
+
+}
+/* oqqranglilar */
+.oqqranglilar{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(237, 244, 247);
+}
+/* ishoralar */
+.c{
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    background-color: rgb(49, 49, 98);
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 2px;
+    color: white;
+    font-size: 25px;
+
+}
+.minus{
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    background-color: rgb(243, 86, 86);
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 2px;
+    color: white;
+    font-size: 25px;
+}
+.boluv{
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    background-color: rgb(90, 138, 249);
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 2px;
+    color: white;
+    font-size: 25px;
+}
+.kopaytiruv{
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    background-color: rgb(232, 232, 71);
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 2px;
+    color: white;
+    font-size: 25px;
+}
+.plus{
+    width: 40px;
+    height: 40px;
+    font-weight: bold;
+    background-color: rgb(81, 225, 81);
+    border-radius: 20px;
+    border: none;
+    padding-bottom: 2px;
+    color: white;
+    font-size: 25px;
+}
